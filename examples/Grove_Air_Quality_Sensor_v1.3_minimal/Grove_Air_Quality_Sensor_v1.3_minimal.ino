@@ -7,7 +7,7 @@ AirQuality airqualitysensor;
 int current_quality =-1;
 void setup()
 {
-    Serial.begin(9600);
+    Serial.begin(115200);
     airqualitysensor.init(A0);
 }
 void loop()
