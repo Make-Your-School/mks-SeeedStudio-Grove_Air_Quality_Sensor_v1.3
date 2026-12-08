@@ -1,3 +1,5 @@
+// minimal Beispiel um die Luftqualität zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include"AirQuality.h"
 #include"Arduino.h"
