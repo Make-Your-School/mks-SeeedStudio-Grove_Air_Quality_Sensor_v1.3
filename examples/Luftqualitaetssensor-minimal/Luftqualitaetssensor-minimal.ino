@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Air_Quality_Sensor_v1.3_minimal.ino");
+    Serial.println("Luftqualitaetssensor-minimal.ino");
 
     // der Sensor muss erst warm werden
     Serial.println("warte 20s auf den Sensor..");
