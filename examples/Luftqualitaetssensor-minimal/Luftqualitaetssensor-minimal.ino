@@ -1,5 +1,6 @@
 // minimal Beispiel um die Luftqualität zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3
 
 #include "Air_Quality_Sensor.h"
 
