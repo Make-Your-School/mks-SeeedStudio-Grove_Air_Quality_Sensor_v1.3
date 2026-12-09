@@ -16,6 +16,8 @@ repo_part: "Grove_Air_Quality_Sensor_v1.3"
 product_url: "https://wiki.seeedstudio.com/Grove-Air_Quality_Sensor_v1.3/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3.git"
 embedded_example_file: "examples/Luftqualitaetssensor-minimal/Luftqualitaetssensor-minimal.ino"
+arduino_libraries:
+    - 'Grove - Air quality sensor'
 status: 'active'
 difficulty: 'recommend'
 ---
